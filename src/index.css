@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #16261F;
+}
+
+.font-display {
+  font-family: 'Fraunces', serif;
+  font-optical-sizing: auto;
+}
+
+.font-mono-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature element: a torn-receipt perforation line */
+.tear-line {
+  height: 16px;
+  background-image: radial-gradient(circle at 10px 8px, #F4F5F1 6px, transparent 6.5px);
+  background-size: 20px 16px;
+  background-repeat: repeat-x;
+  background-position: top;
+}
+
+.tear-line-inverse {
+  height: 16px;
+  background-image: radial-gradient(circle at 10px 8px, #16261F 6px, transparent 6.5px);
+  background-size: 20px 16px;
+  background-repeat: repeat-x;
+}
+
+/* Visible keyboard focus, everywhere */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #C9A227;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Staggered entrance delays, used for the load-in choreography */
+.delay-1 { animation-delay: 0.05s; }
+.delay-2 { animation-delay: 0.12s; }
+.delay-3 { animation-delay: 0.19s; }
+.delay-4 { animation-delay: 0.26s; }
+.delay-5 { animation-delay: 0.33s; }
